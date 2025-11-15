@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Smart Study Planner</h1>
+
+    <div class="input-box">
+        <h2>Enter Your Syllabus</h2>
+        <textarea id="syllabus" placeholder="Enter one topic per line"></textarea>
+
+        <input type="number" id="days" placeholder="Number of days">
+
+        <button onclick="generatePlan()">Generate Plan</button>
+        <button id="deleteAll" class="delete-all" onclick="deleteEntirePlan()">Delete Entire Plan</button>
+    </div>
+
+    <div class="section">
+        <h2>Your Daily Study Plan</h2>
+        <ul id="dailyPlan"></ul>
+    </div>
+
+    <div class="section">
+        <h2>Missed Tasks</h2>
+        <ul id="missedTasks"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
